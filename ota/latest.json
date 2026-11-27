@@ -2,8 +2,8 @@
   "schema": 1,
   "appId": "pt.rjp.hidraulicabacias",
   "channel": "stable",
-  "version": "6.9.0",
+  "version": "6.10.0",
   "minNativeVersion": "6.7.0",
-  "sha256": "96e25bbc6bfd93170d1552777e34f57dd4d4da8a7727e75b67461b4f565119c8",
-  "bundleUrl": "https://raw.githubusercontent.com/ruijpedro/RJP-Hidraulica-OTA/main/ota/ota-v6.9.0/dist.zip"
+  "sha256": "3596804e2bcede029de24d369d5e8b37851a23ca3259399afc96f36d820d0e90",
+  "bundleUrl": "https://raw.githubusercontent.com/ruijpedro/RJP-Hidraulica-OTA/main/ota/ota-v6.10.0/dist.zip"
 }
